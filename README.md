@@ -81,3 +81,7 @@ cd android
 ./gradlew assembleRelease
 
 The APK will be created here: android/app/build/outputs/apk/release/
+
+you can download and install the APK from the link below:
+
+https://drive.google.com/file/d/1w_te2riKrjP1UdzvJxJM8bZn-YeNgsaj/view?usp=drivesdk
